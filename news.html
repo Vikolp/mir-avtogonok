@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Новости Формулы-1 и автоспорта">
+  <title>Новости — Мир автогонок</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <a href="index.html" class="header__logo">
+        <img src="img/logos/f1.jpg" alt="F1" class="header__logo-icon">
+        Мир <span>автогонок</span>
+      </a>
+      <nav class="header__nav" id="nav">
+        <a href="index.html" class="header__link">Главная</a>
+        <a href="calendar.html" class="header__link">Календарь</a>
+        <a href="teams.html" class="header__link">Команды</a>
+        <a href="news.html" class="header__link header__link--active">Новости</a>
+        <a href="results.html" class="header__link">Результаты</a>
+        <a href="about.html" class="header__link">О проекте</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">☀️</button>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="section">
+      <div class="container">
+        <h1 class="section__title">Новости <span>автоспорта</span></h1>
+
+        <div class="filters">
+          <select class="filters__select" id="filter-champ">
+            <option value="all">Все категории</option>
+            <option value="f1">Формула-1</option>
+            <option value="tech">Техника</option>
+            <option value="interview">Интервью</option>
+          </select>
+        </div>
+
+        <div class="news-list">
+          <article class="card news-card" data-champ="f1">
+            <img src="img/cars/car10.jpg" alt="" class="news-card__image">
+            <div class="news-card__content">
+              <span class="news-card__date">29 ноября 2026</span>
+              <h3 class="news-card__title">Антонелли выиграл Гран-при Катара — десятая победа сезона</h3>
+              <p class="news-card__text">Пилот Mercedes финишировал первым, вторым стал Джордж Расселл, третьим — Оскар Пиастри из McLaren. Для Mercedes это первый дубль со времён Монцы.</p>
+              <a href="https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results" class="news-card__link" target="_blank" rel="noopener">Источник: Crash.net →</a>
+            </div>
+          </article>
+
+          <article class="card news-card" data-champ="f1">
+            <img src="img/cars/car8.jpg" alt="" class="news-card__image">
+            <div class="news-card__content">
+              <span class="news-card__date">29 ноября 2026</span>
+              <h3 class="news-card__title">Ferrari закрепила второе место в Кубке конструкторов</h3>
+              <p class="news-card__text">Обе машины Scuderia финишировали в Катаре вне пятёрки, но отрыв от конкурентов позволил команде гарантировать серебро. Mercedes уже стала чемпионом среди конструкторов.</p>
+              <a href="https://www.crash.net/f1/results/1111539/1/new-f1-championship-standings-after-qatar-grand-prix" class="news-card__link" target="_blank" rel="noopener">Источник: Crash.net →</a>
+            </div>
+          </article>
+
+          <article class="card news-card" data-champ="interview">
+            <img src="img/cars/car6.jpg" alt="" class="news-card__image">
+            <div class="news-card__content">
+              <span class="news-card__date">29 ноября 2026</span>
+              <h3 class="news-card__title">Хэмилтон: Ferrari отстаёт от остальных примерно на год</h3>
+              <p class="news-card__text">Семикратный чемпион мира, выступающий в 2026 году за Ferrari, признал, что команде не хватает темпа в борьбе с главными соперниками.</p>
+              <a href="https://www.crash.net/f1/news/1111435/1/lewis-hamilton-claims-ferrari-year-behind-everybody-major-admission" class="news-card__link" target="_blank" rel="noopener">Источник: Crash.net →</a>
+            </div>
+          </article>
+
+          <article class="card news-card" data-champ="f1">
+            <img src="img/cars/car2.jpg" alt="" class="news-card__image">
+            <div class="news-card__content">
+              <span class="news-card__date">22 ноября 2026</span>
+              <h3 class="news-card__title">Верстаппен выиграл Гран-при Лас-Вегаса</h3>
+              <p class="news-card__text">Пилот Red Bull удержал лидерство в напряжённой гонке, на подиуме вместе с ним оказались Ландо Норрис и Оскар Пиастри из McLaren.</p>
+              <a href="https://www.formula1.com/en/latest/article/verstappen-wins-exhilarating-las-vegas-grand-prix-from-norris-and-piastri.2eeBWqekZdir9mdDVK9YVX" class="news-card__link" target="_blank" rel="noopener">Источник: Formula1.com →</a>
+            </div>
+          </article>
+
+          <article class="card news-card" data-champ="f1">
+            <img src="img/tracks/interlagos.jpg" alt="" class="news-card__image">
+            <div class="news-card__content">
+              <span class="news-card__date">8 ноября 2026</span>
+              <h3 class="news-card__title">Норрис победил в Сан-Паулу, Mercedes стал чемпионом среди конструкторов</h3>
+              <p class="news-card__text">Победу в дождевой гонке на Интерлагосе одержал Ландо Норрис, вторым финишировал Верстаппен, стартовавший с 21-го места. Результаты Mercedes обеспечили команде титул Кубка конструкторов.</p>
+              <a href="https://www.silverstone.co.uk/news/f1-2026-sao-paulo-grand-prix-results-norris-dominates-tricky-conditions-interlagos" class="news-card__link" target="_blank" rel="noopener">Источник: Silverstone.co.uk →</a>
+            </div>
+          </article>
+
+          <article class="card news-card" data-champ="tech">
+            <img src="img/cars/car9.jpg" alt="" class="news-card__image">
+            <div class="news-card__content">
+              <span class="news-card__date">Сезон 2026</span>
+              <h3 class="news-card__title">Сезон 2026: новые двигатели, шасси и две новые команды на старте</h3>
+              <p class="news-card__text">Чемпионат 2026 года стал первым с принципиально новыми моторами и шасси. К стартовой решётке присоединились Audi (на базе Sauber) и дебютант Cadillac.</p>
+              <a href="https://www.mercedesamgf1.com/news/f1-2026-calendar-everything-you-need-to-know" class="news-card__link" target="_blank" rel="noopener">Источник: Mercedes-AMG F1 →</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-message is-hidden" id="empty-message">В этой рубрике пока нет публикаций.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div>
+        <div class="footer__brand">Мир <span>автогонок</span></div>
+        <p class="footer__text">Информационный портал о мире автоспорта.</p>
+      </div>
+      <div>
+        <h4 class="footer__title">Разделы</h4>
+        <div class="footer__links">
+          <a href="calendar.html">Календарь</a>
+          <a href="teams.html">Команды</a>
+          <a href="news.html">Новости</a>
+          <a href="results.html">Результаты</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer__title">Информация</h4>
+        <div class="footer__links">
+          <a href="about.html">О проекте</a>
+          <a href="about.html#contact">Контакты</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">© 2026 Мир автогонок · РТУ МИРЭА</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

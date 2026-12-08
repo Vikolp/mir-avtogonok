@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="О проекте Мир автогонок">
+  <title>О проекте — Мир автогонок</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <a href="index.html" class="header__logo">
+        <img src="img/logos/f1.jpg" alt="F1" class="header__logo-icon">
+        Мир <span>автогонок</span>
+      </a>
+      <nav class="header__nav" id="nav">
+        <a href="index.html" class="header__link">Главная</a>
+        <a href="calendar.html" class="header__link">Календарь</a>
+        <a href="teams.html" class="header__link">Команды</a>
+        <a href="news.html" class="header__link">Новости</a>
+        <a href="results.html" class="header__link">Результаты</a>
+        <a href="about.html" class="header__link header__link--active">О проекте</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">☀️</button>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="section">
+      <div class="container">
+        <h1 class="section__title">О <span>проекте</span></h1>
+        <div class="about">
+          <p>
+            <strong>«Мир автогонок»</strong> — информационный клиентский интернет-ресурс, посвящённый миру автоспорта и в первую очередь чемпионату Формулы-1.
+          </p>
+          <p>
+            На сайте собраны актуальные новости, календарь этапов, информация о командах и пилотах, а также таблица личного зачёта. Ресурс разработан в рамках курсовой работы по дисциплине «Проектирование и разработка клиентских частей интернет-ресурсов» в РТУ МИРЭА.
+          </p>
+          <p>
+            <strong>Технологии:</strong> HTML5, CSS3, JavaScript. Адаптивная вёрстка, семантическая разметка, переключатель светлой и тёмной темы, клиентская логика (фильтры, поиск, валидация форм, модальные окна, таймер обратного отсчёта).
+          </p>
+          <p>
+            <strong>Целевая аудитория:</strong> болельщики Формулы-1, любители автоспорта, студенты и все, кто интересуется гонками.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <h2 class="section__title">Обратная <span>связь</span></h2>
+        <p class="page-lead">Есть вопросы или предложения? Напишите нам.</p>
+
+        <form class="form" id="contact-form" novalidate>
+          <div class="form__group">
+            <label class="form__label" for="name">Имя</label>
+            <input class="form__input" type="text" id="name" name="name" placeholder="Ваше имя" required>
+            <span class="form__error">Ошибка</span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="email">Email</label>
+            <input class="form__input" type="email" id="email" name="email" placeholder="name@example.com" required>
+            <span class="form__error">Ошибка</span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="message">Сообщение</label>
+            <textarea class="form__textarea" id="message" name="message" placeholder="Текст сообщения..." required></textarea>
+            <span class="form__error">Ошибка</span>
+          </div>
+          <button type="submit" class="btn btn--primary">Отправить</button>
+          <div class="form__success" role="status">Проверка пройдена. В демонстрационной версии сайта сообщение не отправляется на сервер.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div>
+        <div class="footer__brand">Мир <span>автогонок</span></div>
+        <p class="footer__text">Информационный портал о мире автоспорта.</p>
+      </div>
+      <div>
+        <h4 class="footer__title">Разделы</h4>
+        <div class="footer__links">
+          <a href="calendar.html">Календарь</a>
+          <a href="teams.html">Команды</a>
+          <a href="news.html">Новости</a>
+          <a href="results.html">Результаты</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer__title">Информация</h4>
+        <div class="footer__links">
+          <a href="about.html">О проекте</a>
+          <a href="about.html#contact">Контакты</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">© 2026 Мир автогонок · РТУ МИРЭА</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

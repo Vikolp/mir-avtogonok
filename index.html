@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Мир автогонок — актуальные новости, календарь гонок, команды и пилоты Формулы-1">
+  <title>Мир автогонок — Главная</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header__container">
+      <a href="index.html" class="header__logo">
+        <img src="img/logos/f1.jpg" alt="F1" class="header__logo-icon">
+        Мир <span>автогонок</span>
+      </a>
+      <nav class="header__nav" id="nav">
+        <a href="index.html" class="header__link header__link--active">Главная</a>
+        <a href="calendar.html" class="header__link">Календарь</a>
+        <a href="teams.html" class="header__link">Команды</a>
+        <a href="news.html" class="header__link">Новости</a>
+        <a href="results.html" class="header__link">Результаты</a>
+        <a href="about.html" class="header__link">О проекте</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">☀️</button>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__bg hero__bg--home"></div>
+      <div class="hero__overlay"></div>
+      <div class="container">
+        <div class="hero__content">
+          <span class="hero__badge">Сезон 2026</span>
+          <h1 class="hero__title">Добро пожаловать в <span>Мир автогонок</span></h1>
+          <p class="hero__text">Актуальные новости Формулы-1, календарь этапов, информация о командах и пилотах, результаты гонок — всё в одном месте.</p>
+          <div class="hero__actions">
+            <a href="calendar.html" class="btn btn--primary">Календарь гонок</a>
+            <a href="teams.html" class="btn btn--outline">Команды и пилоты</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Race -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Финал <span>сезона</span></h2>
+        <div class="next-race">
+          <div class="next-race__info">
+            <h3>Гран-при Абу-Даби</h3>
+            <p>Трасса Яс-Марина · 6 декабря 2026 · старт в 17:00 по местному времени (16:00 MSK)</p>
+          </div>
+          <div class="countdown" id="countdown">
+            <!-- filled by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Drivers -->
+    <section class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Пилоты <span>сезона 2026</span></h2>
+        <div class="grid grid--4">
+          <article class="card driver-card">
+            <img src="img/drivers/verstappen.jpg" alt="Макс Верстаппен" class="driver-card__photo">
+            <h3 class="driver-card__name">Макс Верстаппен</h3>
+            <p class="driver-card__team">Oracle Red Bull Racing</p>
+            <span class="driver-card__number" title="Место в личном зачёте">P2</span>
+          </article>
+          <article class="card driver-card">
+            <img src="img/drivers/norris.jpg" alt="Ландо Норрис" class="driver-card__photo">
+            <h3 class="driver-card__name">Ландо Норрис</h3>
+            <p class="driver-card__team">McLaren</p>
+            <span class="driver-card__number" title="Место в личном зачёте">P5</span>
+          </article>
+          <article class="card driver-card">
+            <img src="img/drivers/leclerc.jpg" alt="Шарль Леклер" class="driver-card__photo">
+            <h3 class="driver-card__name">Шарль Леклер</h3>
+            <p class="driver-card__team">Scuderia Ferrari HP</p>
+            <span class="driver-card__number" title="Место в личном зачёте">P6</span>
+          </article>
+          <article class="card driver-card">
+            <img src="img/drivers/piastri.jpg" alt="Оскар Пиастри" class="driver-card__photo">
+            <h3 class="driver-card__name">Оскар Пиастри</h3>
+            <p class="driver-card__team">McLaren</p>
+            <span class="driver-card__number" title="Место в личном зачёте">P7</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest News Preview -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Последние <span>новости</span></h2>
+        <div class="grid grid--3">
+          <article class="card">
+            <img src="img/cars/car10.jpg" alt="" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Антонелли выиграл Гран-при Катара — десятая победа сезона</h3>
+              <p class="card__text">Пилот Mercedes финишировал первым, вторым стал Джордж Расселл, третьим — Оскар Пиастри из McLaren.</p>
+              <div class="card__meta">
+                <span>29 ноября 2026</span>
+                <span class="badge badge--red">F1</span>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/cars/car8.jpg" alt="" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Ferrari закрепила второе место в Кубке конструкторов</h3>
+              <p class="card__text">Обе машины Scuderia финишировали в Катаре вне пятёрки, но отрыв от конкурентов позволил команде гарантировать серебро.</p>
+              <div class="card__meta">
+                <span>29 ноября 2026</span>
+                <span class="badge badge--red">F1</span>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/cars/car6.jpg" alt="" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Хэмилтон: Ferrari отстаёт от остальных примерно на год</h3>
+              <p class="card__text">Семикратный чемпион мира, выступающий в 2026 году за Ferrari, признал, что команде не хватает темпа в борьбе с главными соперниками.</p>
+              <div class="card__meta">
+                <span>29 ноября 2026</span>
+                <span class="badge badge--red">Интервью</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="text-center mt-24">
+          <a href="news.html" class="btn btn--outline">Все новости</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tracks preview -->
+    <section class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Легендарные <span>трассы</span></h2>
+        <div class="grid grid--3">
+          <article class="card">
+            <img src="img/tracks/monaco.jpg" alt="Монако" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Монако</h3>
+              <p class="card__text">Самая престижная уличная трасса в мире автоспорта.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/tracks/spa.jpg" alt="Спа" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Спа-Франкоршам</h3>
+              <p class="card__text">Одна из самых быстрых и сложных трасс календаря.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/tracks/suzuka.jpg" alt="Сузука" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Сузука</h3>
+              <p class="card__text">Любимая трасса многих пилотов благодаря конфигурации «восьмёрка».</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__container">
+      <div>
+        <div class="footer__brand">Мир <span>автогонок</span></div>
+        <p class="footer__text">Информационный портал о мире автоспорта. Новости, календарь, команды и результаты Формулы-1.</p>
+      </div>
+      <div>
+        <h4 class="footer__title">Разделы</h4>
+        <div class="footer__links">
+          <a href="calendar.html">Календарь</a>
+          <a href="teams.html">Команды</a>
+          <a href="news.html">Новости</a>
+          <a href="results.html">Результаты</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer__title">Информация</h4>
+        <div class="footer__links">
+          <a href="about.html">О проекте</a>
+          <a href="about.html#contact">Контакты</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      © 2026 Мир автогонок. Курсовая работа · РТУ МИРЭА
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

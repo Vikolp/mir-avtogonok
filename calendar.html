@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Календарь гонок Формулы-1 сезона 2026">
+  <title>Календарь гонок — Мир автогонок</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <a href="index.html" class="header__logo">
+        <img src="img/logos/f1.jpg" alt="F1" class="header__logo-icon">
+        Мир <span>автогонок</span>
+      </a>
+      <nav class="header__nav" id="nav">
+        <a href="index.html" class="header__link">Главная</a>
+        <a href="calendar.html" class="header__link header__link--active">Календарь</a>
+        <a href="teams.html" class="header__link">Команды</a>
+        <a href="news.html" class="header__link">Новости</a>
+        <a href="results.html" class="header__link">Результаты</a>
+        <a href="about.html" class="header__link">О проекте</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">☀️</button>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="section">
+      <div class="container">
+        <h1 class="section__title">Календарь <span>сезона 2026</span></h1>
+
+        <div class="filters">
+          <label class="visually-hidden" for="filter-month">Месяц</label>
+          <select class="filters__select" id="filter-month">
+            <option value="all">Все месяцы</option>
+            <option value="03">Март</option>
+            <option value="06">Июнь</option>
+            <option value="07">Июль</option>
+            <option value="09">Сентябрь</option>
+            <option value="11">Ноябрь</option>
+            <option value="12">Декабрь</option>
+          </select>
+          <label class="visually-hidden" for="filter-region">Регион</label>
+          <select class="filters__select" id="filter-region">
+            <option value="all">Все регионы</option>
+            <option value="europe">Европа</option>
+            <option value="asia">Азия и Океания</option>
+            <option value="america">Америка</option>
+            <option value="mideast">Ближний Восток</option>
+          </select>
+        </div>
+
+        <div class="grid grid--2">
+          <!-- Race cards -->
+          <article class="card" data-month="03" data-region="asia">
+            <img src="img/tracks/melbourne.jpg" alt="Австралия" class="card__image" onerror="this.src='img/tracks/interlagos.jpg'">
+            <div class="card__body">
+              <h3 class="card__title">Гран-при Австралии</h3>
+              <p class="card__text">Альберт-парк, Мельбурн</p>
+              <div class="card__meta">
+                <span>6–8 марта 2026</span>
+                <span class="badge badge--red">F1</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-month="03" data-region="asia">
+            <img src="img/tracks/suzuka.jpg" alt="Япония" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Гран-при Японии</h3>
+              <p class="card__text">Сузука</p>
+              <div class="card__meta">
+                <span>27–29 марта 2026</span>
+                <span class="badge badge--red">F1</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-month="06" data-region="europe">
+            <img src="img/tracks/monaco.jpg" alt="Монако" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Гран-при Монако</h3>
+              <p class="card__text">Городская трасса Монте-Карло</p>
+              <div class="card__meta">
+                <span>5–7 июня 2026</span>
+                <span class="badge badge--red">F1</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-month="07" data-region="europe">
+            <img src="img/tracks/silverstone.jpg" alt="Великобритания" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Гран-при Великобритании</h3>
+              <p class="card__text">Сильверстоун</p>
+              <div class="card__meta">
+                <span>3–5 июля 2026</span>
+                <span class="badge badge--red">F1</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-month="07" data-region="europe">
+            <img src="img/tracks/spa.jpg" alt="Бельгия" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Гран-при Бельгии</h3>
+              <p class="card__text">Спа-Франкоршам</p>
+              <div class="card__meta">
+                <span>17–19 июля 2026</span>
+                <span class="badge badge--red">F1</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-month="09" data-region="europe">
+            <img src="img/tracks/monza.jpg" alt="Италия" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Гран-при Италии</h3>
+              <p class="card__text">Автодром Монца</p>
+              <div class="card__meta">
+                <span>4–6 сентября 2026</span>
+                <span class="badge badge--red">F1</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-month="11" data-region="america">
+            <img src="img/tracks/interlagos.jpg" alt="Бразилия" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Гран-при Сан-Паулу</h3>
+              <p class="card__text">Интерлагос</p>
+              <div class="card__meta">
+                <span>6–8 ноября 2026</span>
+                <span class="badge badge--red">F1</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-month="12" data-region="mideast">
+            <img src="img/other/night1.jpg" alt="Абу-Даби" class="card__image">
+            <div class="card__body">
+              <h3 class="card__title">Гран-при Абу-Даби</h3>
+              <p class="card__text">Яс-Марина · Финал сезона</p>
+              <div class="card__meta">
+                <span>4–6 декабря 2026</span>
+                <span class="badge badge--green">Финал</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-message is-hidden" id="empty-message">В выбранном месяце и регионе этапов нет.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div>
+        <div class="footer__brand">Мир <span>автогонок</span></div>
+        <p class="footer__text">Информационный портал о мире автоспорта.</p>
+      </div>
+      <div>
+        <h4 class="footer__title">Разделы</h4>
+        <div class="footer__links">
+          <a href="calendar.html">Календарь</a>
+          <a href="teams.html">Команды</a>
+          <a href="news.html">Новости</a>
+          <a href="results.html">Результаты</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer__title">Информация</h4>
+        <div class="footer__links">
+          <a href="about.html">О проекте</a>
+          <a href="about.html#contact">Контакты</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">© 2026 Мир автогонок · РТУ МИРЭА</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

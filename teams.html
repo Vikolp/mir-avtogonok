@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Команды и пилоты Формулы-1">
+  <title>Команды и пилоты — Мир автогонок</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <a href="index.html" class="header__logo">
+        <img src="img/logos/f1.jpg" alt="F1" class="header__logo-icon">
+        Мир <span>автогонок</span>
+      </a>
+      <nav class="header__nav" id="nav">
+        <a href="index.html" class="header__link">Главная</a>
+        <a href="calendar.html" class="header__link">Календарь</a>
+        <a href="teams.html" class="header__link header__link--active">Команды</a>
+        <a href="news.html" class="header__link">Новости</a>
+        <a href="results.html" class="header__link">Результаты</a>
+        <a href="about.html" class="header__link">О проекте</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">☀️</button>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="section">
+      <div class="container">
+        <h1 class="section__title">Команды и <span>пилоты</span></h1>
+
+        <div class="filters">
+          <input type="text" class="filters__input" id="search-input" placeholder="Поиск по имени или команде...">
+        </div>
+
+        <!-- Teams -->
+        <h2 class="section__title subsection-title">Команды</h2>
+        <div class="grid grid--2 grid--spaced">
+          <article class="card team-card" data-search="red bull oracle verstappen hadjar">
+            <img src="img/logos/redbull.jpg" alt="Red Bull" class="team-card__logo">
+            <div class="team-card__info">
+              <h3>Oracle Red Bull Racing</h3>
+              <p>Австрия · Кубок конструкторов: 3-е место, 456 очков</p>
+            </div>
+          </article>
+          <article class="card team-card" data-search="ferrari hamilton leclerc">
+            <img src="img/logos/ferrari.jpg" alt="Ferrari" class="team-card__logo">
+            <div class="team-card__info">
+              <h3>Scuderia Ferrari HP</h3>
+              <p>Италия · Кубок конструкторов: 2-е место, 531 очко</p>
+            </div>
+          </article>
+          <article class="card team-card" data-search="mclaren norris piastri">
+            <img src="img/logos/mclaren.jpg" alt="McLaren" class="team-card__logo">
+            <div class="team-card__info">
+              <h3>McLaren Mastercard F1 Team</h3>
+              <p>Великобритания · Кубок конструкторов: 4-е место, 456 очков</p>
+            </div>
+          </article>
+          <article class="card team-card" data-search="mercedes antonelli russell">
+            <img src="img/logos/mercedes.jpg" alt="Mercedes" class="team-card__logo">
+            <div class="team-card__info">
+              <h3>Mercedes-AMG PETRONAS F1 Team</h3>
+              <p>Германия · Чемпион Кубка конструкторов 2026, 736 очков</p>
+            </div>
+          </article>
+          <article class="card team-card" data-search="aston martin alonso stroll">
+            <img src="img/logos/astonmartin.jpg" alt="Aston Martin" class="team-card__logo">
+            <div class="team-card__info">
+              <h3>Aston Martin Aramco F1 Team</h3>
+              <p>Великобритания · Кубок конструкторов: 10-е место, 7 очков</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Drivers -->
+        <h2 class="section__title subsection-title">Пилоты</h2>
+        <p class="page-lead">Место в личном зачёте указано по итогам сезона 2026 (6 декабря 2026).</p>
+        <div class="grid grid--3">
+          <article class="card driver-card" data-search="max verstappen red bull" data-modal="modal-verstappen">
+            <img src="img/drivers/verstappen.jpg" alt="Макс Верстаппен" class="driver-card__photo">
+            <h3 class="driver-card__name">Макс Верстаппен</h3>
+            <p class="driver-card__team">Oracle Red Bull Racing</p>
+            <span class="driver-card__number" title="Место в личном зачёте">P2</span>
+            <button class="btn btn--sm btn--outline btn--spaced" data-modal="modal-verstappen">Подробнее</button>
+          </article>
+
+          <article class="card driver-card" data-search="ландо норрис lando norris mclaren" data-modal="modal-norris">
+            <img src="img/drivers/norris.jpg" alt="Ландо Норрис" class="driver-card__photo">
+            <h3 class="driver-card__name">Ландо Норрис</h3>
+            <p class="driver-card__team">McLaren</p>
+            <span class="driver-card__number" title="Место в личном зачёте">P5</span>
+            <button class="btn btn--sm btn--outline btn--spaced" data-modal="modal-norris">Подробнее</button>
+          </article>
+
+          <article class="card driver-card" data-search="шарль леклер charles leclerc ferrari" data-modal="modal-leclerc">
+            <img src="img/drivers/leclerc.jpg" alt="Шарль Леклер" class="driver-card__photo">
+            <h3 class="driver-card__name">Шарль Леклер</h3>
+            <p class="driver-card__team">Scuderia Ferrari HP</p>
+            <span class="driver-card__number" title="Место в личном зачёте">P6</span>
+            <button class="btn btn--sm btn--outline btn--spaced" data-modal="modal-leclerc">Подробнее</button>
+          </article>
+
+          <article class="card driver-card" data-search="оскар пиастри oscar piastri mclaren" data-modal="modal-piastri">
+            <img src="img/drivers/piastri.jpg" alt="Оскар Пиастри" class="driver-card__photo">
+            <h3 class="driver-card__name">Оскар Пиастри</h3>
+            <p class="driver-card__team">McLaren</p>
+            <span class="driver-card__number" title="Место в личном зачёте">P7</span>
+            <button class="btn btn--sm btn--outline btn--spaced" data-modal="modal-piastri">Подробнее</button>
+          </article>
+
+          <article class="card driver-card" data-search="карлос сайнс carlos sainz williams" data-modal="modal-sainz">
+            <img src="img/drivers/sainz.jpg" alt="Карлос Сайнс" class="driver-card__photo">
+            <h3 class="driver-card__name">Карлос Сайнс</h3>
+            <p class="driver-card__team">Atlassian Williams F1 Team</p>
+            <span class="driver-card__number" title="Место в личном зачёте">P16</span>
+            <button class="btn btn--sm btn--outline btn--spaced" data-modal="modal-sainz">Подробнее</button>
+          </article>
+
+          <article class="card driver-card" data-search="льюис хэмилтон lewis hamilton ferrari" data-modal="modal-hamilton">
+            <img src="img/drivers/hamilton.jpg" alt="Льюис Хэмилтон" class="driver-card__photo">
+            <h3 class="driver-card__name">Льюис Хэмилтон</h3>
+            <p class="driver-card__team">Scuderia Ferrari HP</p>
+            <span class="driver-card__number" title="Место в личном зачёте">P4</span>
+            <button class="btn btn--sm btn--outline btn--spaced" data-modal="modal-hamilton">Подробнее</button>
+          </article>
+        </div>
+
+        <p class="empty-message is-hidden" id="empty-message">Ничего не найдено. Попробуйте другой запрос.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modals -->
+  <div class="modal" id="modal-verstappen" role="dialog" aria-modal="true" aria-labelledby="modal-verstappen-title">
+    <div class="modal__content">
+      <button class="modal__close" aria-label="Закрыть">×</button>
+      <h3 class="modal__title" id="modal-verstappen-title">Макс Верстаппен</h3>
+      <div class="modal__body">
+        <p><strong>Команда:</strong> Oracle Red Bull Racing</p>
+        <p><strong>Место в чемпионате:</strong> 2-е</p>
+        <p><strong>Страна:</strong> Нидерланды</p>
+        <p><strong>Дата рождения:</strong> 30 сентября 1997</p>
+        <p class="modal__lead">Четырёхкратный чемпион мира Формулы-1 (2021–2024). По итогам сезона 2026 занял второе место в личном зачёте.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-norris" role="dialog" aria-modal="true" aria-labelledby="modal-norris-title">
+    <div class="modal__content">
+      <button class="modal__close" aria-label="Закрыть">×</button>
+      <h3 class="modal__title" id="modal-norris-title">Ландо Норрис</h3>
+      <div class="modal__body">
+        <p><strong>Команда:</strong> McLaren</p>
+        <p><strong>Место в чемпионате:</strong> 5-е</p>
+        <p><strong>Страна:</strong> Великобритания</p>
+        <p class="modal__lead">Чемпион мира Формулы-1 2025 года. В сезоне 2026 выиграл Гран-при Сан-Паулу; на счету пилота три победы в этом году.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-leclerc" role="dialog" aria-modal="true" aria-labelledby="modal-leclerc-title">
+    <div class="modal__content">
+      <button class="modal__close" aria-label="Закрыть">×</button>
+      <h3 class="modal__title" id="modal-leclerc-title">Шарль Леклер</h3>
+      <div class="modal__body">
+        <p><strong>Команда:</strong> Scuderia Ferrari HP</p>
+        <p><strong>Место в чемпионате:</strong> 6-е</p>
+        <p><strong>Страна:</strong> Монако</p>
+        <p class="modal__lead">Пилот Ferrari. По итогам сезона 2026 занял шестое место в личном зачёте.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-piastri" role="dialog" aria-modal="true" aria-labelledby="modal-piastri-title">
+    <div class="modal__content">
+      <button class="modal__close" aria-label="Закрыть">×</button>
+      <h3 class="modal__title" id="modal-piastri-title">Оскар Пиастри</h3>
+      <div class="modal__body">
+        <p><strong>Команда:</strong> McLaren</p>
+        <p><strong>Место в чемпионате:</strong> 7-е</p>
+        <p><strong>Страна:</strong> Австралия</p>
+        <p class="modal__lead">Пилот McLaren. В Лас-Вегасе и Катаре подряд поднялся на подиум, в Лас-Вегасе стартовал с 17-го места.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-sainz" role="dialog" aria-modal="true" aria-labelledby="modal-sainz-title">
+    <div class="modal__content">
+      <button class="modal__close" aria-label="Закрыть">×</button>
+      <h3 class="modal__title" id="modal-sainz-title">Карлос Сайнс</h3>
+      <div class="modal__body">
+        <p><strong>Команда:</strong> Atlassian Williams F1 Team</p>
+        <p><strong>Место в чемпионате:</strong> 16-е</p>
+        <p><strong>Страна:</strong> Испания</p>
+        <p class="modal__lead">Пилот Williams. В Лас-Вегасе финишировал восьмым в своём 250-м Гран-при.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-hamilton" role="dialog" aria-modal="true" aria-labelledby="modal-hamilton-title">
+    <div class="modal__content">
+      <button class="modal__close" aria-label="Закрыть">×</button>
+      <h3 class="modal__title" id="modal-hamilton-title">Льюис Хэмилтон</h3>
+      <div class="modal__body">
+        <p><strong>Команда:</strong> Scuderia Ferrari HP</p>
+        <p><strong>Место в чемпионате:</strong> 4-е</p>
+        <p><strong>Страна:</strong> Великобритания</p>
+        <p class="modal__lead">Семикратный чемпион мира. В 2026 году выступает за Ferrari и занял пятое место в личном зачёте.</p>
+      </div>
+    </div>
+  </div>
+
+<footer class="footer">
+    <div class="footer__container">
+      <div>
+        <div class="footer__brand">Мир <span>автогонок</span></div>
+        <p class="footer__text">Информационный портал о мире автоспорта.</p>
+      </div>
+      <div>
+        <h4 class="footer__title">Разделы</h4>
+        <div class="footer__links">
+          <a href="calendar.html">Календарь</a>
+          <a href="teams.html">Команды</a>
+          <a href="news.html">Новости</a>
+          <a href="results.html">Результаты</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer__title">Информация</h4>
+        <div class="footer__links">
+          <a href="about.html">О проекте</a>
+          <a href="about.html#contact">Контакты</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">© 2026 Мир автогонок · РТУ МИРЭА</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
